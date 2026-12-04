@@ -1,5 +1,25 @@
 [
     {
+        "title": "Monte um cartão em HTML e JavaScript que mostra o horário e a altura previstos para a próxima maré alta e baixa no seu site.",
+        "data": "2026-12-03T00:00:00Z",
+        "assets_path": "posts/03-12-2026-como-colocar-tabua-de-mare-no-site/assets",
+        "content_path": "posts/03-12-2026-como-colocar-tabua-de-mare-no-site/content.md",
+        "slug": "03-12-2026-como-colocar-tabua-de-mare-no-site",
+        "path_post": "03-12-2026-como-colocar-tabua-de-mare-no-site",
+        "headline": "Como colocar a tábua de maré no seu site com HTML e JavaScript",
+        "image": "posts/03-12-2026-como-colocar-tabua-de-mare-no-site/assets/main.jpg",
+        "authors": [
+            {
+                "type": [
+                    "creator"
+                ],
+                "name": "André Luiz",
+                "email": "andreluiz.ddev@proton.me",
+                "created_at": "2026-12-03T00:00:00Z"
+            }
+        ]
+    },
+    {
         "title": "Entenda quem mede a maré nos portos, como as observações viram previsões e quais períodos de coleta, envio e publicação estão documentados.",
         "data": "2026-11-17T00:00:00Z",
         "assets_path": "posts/17-11-2026-entrega-dados-mare-portos/assets",
