@@ -29,6 +29,7 @@ TASK/
 *.db
 *.js
 !assets/blog.js
+!assets/highlight-11.11.1.min.js
 
 # Ignore installed modules through `v install --local`:
 modules/
