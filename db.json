@@ -40,6 +40,26 @@
         ]
     },
     {
+        "title": "Conheça as máquinas de prever marés que usavam engrenagens, polias e papel para calcular tábuas, com fotografias históricas do acervo da NOAA.",
+        "data": "2026-11-04T00:00:00Z",
+        "assets_path": "posts/04-11-2026-maquina-previsao-mare/assets",
+        "content_path": "posts/04-11-2026-maquina-previsao-mare/content.md",
+        "slug": "04-11-2026-maquina-previsao-mare",
+        "path_post": "04-11-2026-maquina-previsao-mare",
+        "headline": "Quando a tábua de maré era calculada com engrenagens",
+        "image": "posts/04-11-2026-maquina-previsao-mare/assets/main.jpg",
+        "authors": [
+            {
+                "type": [
+                    "creator"
+                ],
+                "name": "André Luiz",
+                "email": "andreluiz.ddev@proton.me",
+                "created_at": "2026-11-04T00:00:00Z"
+            }
+        ]
+    },
+    {
         "title": "Veja como usar horários e alturas previstos para organizar a saída e a volta da pesca, com um exemplo real do Porto do Mucuripe.",
         "data": "2026-10-20T00:00:00Z",
         "assets_path": "posts/20-10-2026-pesca-e-mare/assets",
