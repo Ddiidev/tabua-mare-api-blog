@@ -1,5 +1,25 @@
 [
     {
+        "title": "Saiba de onde vêm os dados da Tábua de Maré API, o que o projeto faz com as previsões da Marinha e onde consultar as fontes oficiais.",
+        "data": "2026-12-14T00:00:00Z",
+        "assets_path": "posts/14-12-2026-origem-dos-dados-tabua-de-mare-api/assets",
+        "content_path": "posts/14-12-2026-origem-dos-dados-tabua-de-mare-api/content.md",
+        "slug": "14-12-2026-origem-dos-dados-tabua-de-mare-api",
+        "path_post": "14-12-2026-origem-dos-dados-tabua-de-mare-api",
+        "headline": "De onde vêm os dados da Tábua de Maré API?",
+        "image": "posts/14-12-2026-origem-dos-dados-tabua-de-mare-api/assets/main.jpg",
+        "authors": [
+            {
+                "type": [
+                    "creator"
+                ],
+                "name": "André Luiz",
+                "email": "andreluiz.ddev@proton.me",
+                "created_at": "2026-12-14T00:00:00Z"
+            }
+        ]
+    },
+    {
         "title": "Monte um cartão em HTML e JavaScript que mostra o horário e a altura previstos para a próxima maré alta e baixa no seu site.",
         "data": "2026-12-03T00:00:00Z",
         "assets_path": "posts/03-12-2026-como-colocar-tabua-de-mare-no-site/assets",
