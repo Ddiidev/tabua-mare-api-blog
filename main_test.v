@@ -81,7 +81,7 @@ fn test_build_blog_posting_schema_encodes_content_and_authors() {
 		data:     '2026-10-20T00:00:00Z'
 		authors:  [
 			entities.Author{ name: 'André Luiz', email: 'privado@example.com' }
-			entities.Author{ name: 'Outra autora' },
+			entities.Author{ name: 'Outra autora' }
 		]
 	}
 	encoded := build_blog_posting_schema(post, 'https://tabuamare.api.br/blog/post/teste', 'https://example.com/image.jpg')
